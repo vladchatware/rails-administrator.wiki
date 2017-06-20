@@ -1,17 +1,15 @@
 # User
 
-* id
-* email
-* first name
-* last name
-* birthdate
-* bio
-* role
-* img
-* role_id
+* id int
+* email string
+* first name string
+* last name string
+* birthdate datetime
+* bio string
+* role_id int
 
 ## Role
 
-* id
-* name
+* id int
+* name string
 
