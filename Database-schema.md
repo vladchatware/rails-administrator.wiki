@@ -5,16 +5,13 @@
 * first name
 * last name
 * birthdate
-* bii
+* bio
 * role
 * img
+* role_id
 
 ## Role
 
 * id
 * name
 
-## Role_User
-
-* user_id
-* role_id
