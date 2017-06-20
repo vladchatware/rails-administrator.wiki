@@ -25,6 +25,7 @@
 
 * user list
 * select user
+* delete user
 
 ## Edit user page
 
