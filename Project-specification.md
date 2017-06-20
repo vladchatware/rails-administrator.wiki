@@ -7,8 +7,8 @@
 * rspec
 * sqlite3
 * postgresql
-* heroku
 
+* heroku
 * acl9 (maybe)
 * paperclip (maybe)
 
