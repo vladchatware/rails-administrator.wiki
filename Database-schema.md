@@ -1,6 +1,4 @@
-# Database schema
-
-## User
+# User
 
 * id
 * email
