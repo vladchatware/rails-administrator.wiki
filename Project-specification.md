@@ -14,6 +14,6 @@
 
 ## Front end
 
-* react
-* redux
-* jester
+* react (modern single page web application)
+* redux (an architecture)
+* jester (testing tool)
