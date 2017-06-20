@@ -2,6 +2,8 @@
 
 1. User registration
 2. User management
+3. User info printing
+4. User info email sending
 
 # Sitemap
 
@@ -35,3 +37,4 @@
 * birth date
 * bio
 * profile picture
+* send email
